@@ -61,5 +61,5 @@ jobs:
         with:
           push: true
           tags: |
-            ghcr.io/${{ github.repository }}:latest
-            ghcr.io/${{ github.repository }}:${{ github.sha }}
+            ghcr.io/thestackhunter/devops-kt3:latest
+            ghcr.io/thestackhunter/devops-kt3:${{ github.sha }}
